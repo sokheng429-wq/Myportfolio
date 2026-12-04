@@ -1,12 +1,8 @@
-import student from "../img/proj/student.jpg"
-import camland from "../img/proj/camland.jpg"
+import schematicInventory from "../img/proj/schematic-inventory.png"
 import el from "../img/proj/el.jpg"
-import login from "../img/proj/loginspring.jpg"
-import ems from "../img/ems.jpg"
 import pink from "../img/proj/pinky.jpg"
-import homerental from "../img/proj/homerantel.jpg"
+import groceriesTasks from "../img/proj/b-groceries-tasks.png"
 import zando from "../img/proj/zando.jpg"
-import food from "../img/proj/food.jpg"
 import inventory from "../img/iven.jpg"
 
 const projects = [
@@ -60,18 +56,11 @@ const projects = [
     {
         id: 4,
         navId: "4",
-        title: 'Homerental 🏠',
-        description: 'A home rental web application with React frontend and FastAPI backend. This project is still under development, and I am actively working on it to enhance its features and functionality. backend deploy on render it only wake for 15 minute open backend demo for it working',
-        imgSrc: homerental,
-        codeLinks: [
-            { label: 'Frontend', url: 'https://github.com/sokheng429-wq/HomeRental-Frontend' },
-            { label: 'Backend', url: 'https://github.com/sokheng429-wq/HomeRental-Backend' },
-        ],
-        demoLinks: [
-            { label: 'Frontend', url: 'https://homerental.sokheng429.workers.dev/' },
-            { label: 'Backend', url: 'https://homerental-backend-3.onrender.com' },
-        ],
-        technologies: ['Reactjs', 'FastAPI', 'PostgreSQL']
+        title: 'B Groceries Internal To-Do Tasks',
+        description: 'An internal task management app for assigning work, tracking approvals and team KPIs, and generating reports.',
+        imgSrc: groceriesTasks,
+        codeLink: 'https://github.com/Bgroceriescompany/B-Groceries-Internal-To-Do-Task-',
+        technologies: ['React', 'TypeScript', 'Express', 'PostgreSQL', 'Prisma', 'Redis']
     },
     {
         id: 5,
@@ -86,57 +75,15 @@ const projects = [
     {
         id: 6,
         navId: "6",
-        title: 'DeliveryFood 🍔',
-        description: 'A food delivery mobile application built with Flutter still under derverloping .',
-        imgSrc: food,
-        codeLink: 'https://github.com/sokheng429-wq/DeliveryFood-AppHeng',
-        demoLink: 'https://youtube.com/shorts/1S-2wTXgqac',
-        technologies: ['Flutter', 'Dart']
-    },
-    {
-        id: 7,
-        navId: "7",
-        title: 'Students Management 📚',
-        description: 'This is management system for students, build with springboot java and mysql database',
-        imgSrc: student,
-        codeLink: 'https://github.com/sokheng429-wq/student-managements.git',
-        demoLink: 'https://youtu.be/UGQfupnOXro',
-        technologies: ['Java', 'Spring Boot', 'MySQL']
-    },
-    {
-        id: 8,
-        navId: "8",
-        title: 'CamLandTraveler 📢',
-        description: 'reactjs website build for test deployment on cloudfare',
-        imgSrc: camland,
-        codeLink: 'https://github.com/sokheng429-wq/CamLandTraveler.git',
-        demoLink: 'https://camlandtraveler.sokheng429.workers.dev/',
-        technologies: ['Node', 'React', 'Tailwind']
-    },
-    {
-        id: 9,
-        navId: "9",
-        title: 'SPRINGSECURITY ',
-        description: 'A basic Spring Boot and Spring Security authentication project.',
-        imgSrc: login,
-        codeLink: 'https://github.com/sokheng429-wq/SPRINGSECURITY.git',
-        demoLink: 'https://youtu.be/UF1X8qwNKTs',
-        technologies: ['Spring Boot', 'MySQL']
-    },
-    {
-        id: 10,
-        navId: "10",
-        title: 'EMS (Employee Management System) ',
-        description: 'A simple employee management system built with Spring Boot and PostgreSQL.',
-        imgSrc: ems,
+        title: 'B Groceries Schematic Inventory',
+        description: 'A store inventory app for mapping product locations, tracking stock levels, and planning shelf refills.',
+        imgSrc: schematicInventory,
         codeLinks: [
-            { label: 'Frontend', url: 'https://github.com/sokheng429-wq/ems-frontend.git' },
-            { label: 'Backend', url: 'https://github.com/sokheng429-wq/ems-backend.git' },
+            { label: 'Frontend', url: 'https://github.com/Bgroceriescompany/Schematic-Inventory---Frontend-' },
+            { label: 'Backend', url: 'https://github.com/Bgroceriescompany/Schematic-Inventory---Backend' },
         ],
-        demoLink: 'https://www.youtube.com/watch?v=cy6v3E6Rf0A',
-        technologies: ['Reactjs', 'Spring Boot', 'PostgreSQL']
+        technologies: ['React', 'Vite', 'Tailwind CSS']
     },
-
 ];
 
 

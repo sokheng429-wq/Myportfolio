@@ -14,7 +14,7 @@ function School() {
         },
         {
             title: "Beltie University",
-            duration: "2024 - Present | Year 4, Semester 2",
+            duration: "2024 - 2026 | Fresh Graduate",
             link: "https://www.beltei.edu.kh/biu/asaihl",
             subtitle: "Software Engineering",
         },

@@ -3,6 +3,11 @@ import WorkExpItem from "./WorkExpItem";
 function WorkExp() {
     const workExperiences = [
         {
+            title: "IT Developer",
+            date: "January 2026 - Present",
+            description: "Nearly one year in the role as of December 2026.",
+        },
+        {
             title: "IT Support",
             date: "2 Years",
             description:
